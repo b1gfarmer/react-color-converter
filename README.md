@@ -1,16 +1,43 @@
-# React + Vite
+# HEX to RGB Color Converter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Конвертер цветов из формата HEX в RGB, реализованный на React с использованием Vite.
 
-Currently, two official plugins are available:
+## Особенности
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Поддержка ввода цвета в формате `#RRGGBB`
+- Автоматическая конвертация в RGB
+- Изменение фона страницы на введённый цвет
+- Валидация ввода и отображение ошибки при некорректном HEX
+- Плавное изменение фона
+- Контрастные стили для ввода и результата
 
-## React Compiler
+## Как запустить проект
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Клонируйте репозиторий:
 
-## Expanding the ESLint configuration
+   ```bash
+   git clone https://github.com/b1gfarmer/react-color-converter.git
+   ```
+3. Перейдите в папку проекта:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+   ```bash
+   cd react-color-converter
+   ```
+4. Установите зависимости:
+
+   ```bash
+   yarn
+   ```
+5. Запустите dev-сервер:
+
+   ```bash
+   yarn dev
+   ```
+6. Откройте браузер по адресу, который покажет Vite (обычно [http://localhost:5173](http://localhost:5173))
+
+## Стек технологий
+
+* React
+* Vite
+* HTML / CSS / JS
+
